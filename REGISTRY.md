@@ -1,0 +1,27 @@
+```
+reg.exe
+  Hives
+    Keys
+     Sub-keys, Values
+ 
+Reg add, reg query, reg delete
+
+Get-ChildItem HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+
+get-item * -force -stream * | Where-Object { $_.stream -ne '$DATA' } | Select-Object pspath
+
+for x in $(find /home -type f); do wc -l $x*; done
+
+awk '{print $1,$2,$3,$4,$5,$6}' OFS="," connections > CSV.txt
+
+
+while IFS=: read u x g members
+do
+    members=$(tr ',' '\n' <<<"$members" | sort | xargs | tr ' ' ',')
+    printf "%s:%s:%d:%s\n" "$u" "$x" $g "$members"
+done </etc/group
+
+garviel box is system d
+bombadil sysV system y
+
+```
