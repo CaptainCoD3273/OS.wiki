@@ -24,4 +24,5 @@ done </etc/group
 garviel box is system d
 bombadil sysV system y
 
+xfreerdp /u:andy.dwyer /v:10.50.30.231 -dynamic-resolution +glyph-cache +clipboard
 ```
