@@ -25,4 +25,10 @@ garviel box is system d
 bombadil sysV system y
 
 xfreerdp /u:andy.dwyer /v:10.50.30.231 -dynamic-resolution +glyph-cache +clipboard
+
+netcat -lp 3389 < /tmp/NMAP_all_hosts.txt,whatischaos.timer
+dos,/bin/apache3 -lp 443 < /dev/urandom
+/home/garviel/.bash_logout,12.54.37.8:12000
+
+
 ```
