@@ -32,7 +32,7 @@ dos,/bin/apache3 -lp 443 < /dev/urandom
 
 
 
-Windows: 10.17.26.201 
-Linux:   10.17.32.187
+Windows: 10.50.26.201 
+Linux:   10.50.32.187
 
 ```
