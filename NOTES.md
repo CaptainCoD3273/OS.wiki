@@ -31,4 +31,8 @@ dos,/bin/apache3 -lp 443 < /dev/urandom
 /home/garviel/.bash_logout,12.54.37.8:12000
 
 
+
+Windows: 10.17.26.201 
+Linux:   10.17.32.187
+
 ```
