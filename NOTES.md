@@ -35,30 +35,6 @@ dos,/bin/apache3 -lp 443 < /dev/urandom
 Windows: 10.50.26.201 
 Linux:   10.50.32.187
 
-1nstallM4lwar3.exe
-
-S3tupMalw4re.exe
-
-\Device\HarddiskVolume1  C:\Users\Public\Downloads\S3tupMalw4re.exe
-
-Malware_Config
-
-Trigger_Malw4r3
-
-
-
-# Profil3_H1jacker
-
-FILE=/tmp/lucky_scr1pt.sh
-if [ ! -f "$FILE" ]; then
-echo "cd /tmp" > /tmp/lucky_scr1pt.sh
-echo "python -m SimpleHTTPServer 7777" >> /tmp/lucky_scr1pt.sh
-echo "# aut0mate_3vil"
-chmod +x /tmp/lucky_scr1pt.sh
-fi
-
-
-
 
 
 ```
