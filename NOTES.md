@@ -35,6 +35,7 @@ dos,/bin/apache3 -lp 443 < /dev/urandom
 Windows: 10.50.26.201 
 Linux:   10.50.32.187
 
-
+Windows_Services_Basics_7 (example is the answer)
+Windows_Memory_Analysis_Basics_3 (Volatility questions were not clear that to get them to work you needed the gui)
 
 ```
